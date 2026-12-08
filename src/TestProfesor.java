@@ -8,7 +8,7 @@ public class TestProfesor {
 
         // Probamos un salario negativo: tiene que dar error
         try {
-            profesor.setSalario(-100);
+            profesor.setSalario(-200);
         } catch (IllegalArgumentException e) {
             System.out.println("Error: " + e.getMessage());
         }
